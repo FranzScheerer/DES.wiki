@@ -1,6 +1,6 @@
 If we choose b=0 in y^2= x^3 + ax + b we can easly calculate |#Fp(E)|. The value is (prime + 1). We can find primes so that (prime+1)/4 is also prime. In this case everything becomes extremely easy. The cofactor h is smaller or equal four. If we multiply the base point G by 4, we get another base G' and n is prime - perfect! 
 
-It also works with a = 0, and b nonzero, if gcd(3,prime) = 1. In such a case |#Fp(E)| is also (prime +1) and finally also a = 0 and b = 0 is a good choice, because |#Fp(E)| gets equal to the prime.
+It also works with a = 0, and b nonzero, if gcd(3,prime) = 1. In such a case |#Fp(E)| is also (prime +1) and finally also a = 0 and b = 0 is a good choice, because |#Fp(E)| gets equal to the prime. It means n = prime and h = 1. This is most preferable.
   
 <cite>
 Domain parameters
