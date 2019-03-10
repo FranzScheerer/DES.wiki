@@ -1,4 +1,4 @@
-If we choose b=0 in y^2= x^3 + ax + b we can easly calculate |#Fp(E)|. The value is (p + 1). We can find primes p, so that (p+1)/4 is also prime. In this case everything becomes extremely easy. The cofactor h is smaller or equal four. If we multiply the base point G by 4, we get another base G' and n is prime - perfect! 
+If we choose b=0, and a nonzero in y^2= x^3 + ax + b we can easly calculate |#Fp(E)|. The value is (p + 1). We can find primes p, so that (p+1)/4 is also prime. In this case everything becomes extremely easy. The cofactor h is smaller or equal four. If we multiply the base point G by 4, we get another base G' and n is prime - perfect! 
 
 It also works with a = 0, and b nonzero, if gcd(3,p-1) = 1. In such a case |#Fp(E)| is also (p+1) and finally also a = 0, and b = 0 is a good choice, because |#Fp(E)| gets equal to the prime p. It also means n = p is prime and h = 1. This is most preferable.
   
