@@ -1,4 +1,4 @@
-If we choose b = 0, and a nonzero in y^2 = x^3 + ax + b (mod p) with a prime number p with p mmod 4 = 3, we can easy calculate the number of points on the elliptic curve. The value is the prime plus one, (p + 1). 
+If we choose b = 0, and a nonzero in y^2 = x^3 + ax + b (mod p) with a prime number p with p mod 4 = 3, we can easy calculate the number of points on the elliptic curve. The value is the prime plus one, (p + 1). 
 
 We can find a prime p, such that (p+1)/4 is prime, too. In such a case all is fine. The so called cofactor h is smaller or equal four. If we multiply any base point G by 4 to get another base point G' and order of the subgroup of G', let's call it n, is now prime - perfect! 
 
