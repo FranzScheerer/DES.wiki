@@ -2,7 +2,7 @@ If we choose b = 0, and a nonzero in y^2 = x^3 + ax + b (mod p) with a prime num
 
 We can find a prime p, such that (p+1)/4 is prime, too. In such a case all is fine. The so called cofactor h is smaller or equal four. If we multiply any base point G by 4 to get another base point G' and order of the subgroup of G', let's call it n, is now prime - perfect! 
 
-It also works with a = 0, and b nonzero, if the greatest common divisor of 3 and p-1 is one, gcd(3,p-1) = 1. Now the number of points is also (p+1). But a = 0, and b = 0 is a very bad choice. The signature becomes completely insecure, if a and b is zero modulo p with p mod 4 = 3 and (x,y) = d (1,1), we now can calculate  
+It also works with a = 0, and b nonzero, if the greatest common divisor of 3 and p-1 is one, gcd(3, p-1) = 1. Now the number of points is also (p+1). But a = 0, and b = 0 is a very bad choice. The signature becomes completely insecure, if a and b is zero modulo p with p mod 4 = 3 and (x,y) = d (1,1), we now can calculate  
 <math> d =  x ^ {(p-2)(p+1)/4} \bmod p </math>
  
 In fact the size of p is not important, but the size of n. It means the cofactor h might be larger as long as n remains large enough.
