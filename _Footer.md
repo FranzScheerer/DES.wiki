@@ -1,6 +1,6 @@
-If we choose b = 0, and a nonzero in y^2 = x^3 + ax + b (mod p) with a prime number p with p mod 4 = 3, we can  calculate the number of points on the elliptic curve. The value is the prime plus one, (p + 1). 
+The equation y^2 = x^3 + ax + b (mod p) defines an elliptic curve. If we choose b = 0, and a nonzero, p and (p+1)/4 primes, p mod  4 = 3. We now can  calculate the number of points on the elliptic curve. The value is the prime p plus one, (p + 1). 
 
-We can find a prime p, such that (p+1)/4 is prime, too. In such a case all is fine. The so called cofactor h is smaller or equal four. If we multiply any base point G by 4 we get another base point G'. The order of the subgroup of G' is (p+1)/4, a prime - perfect! 
+In such a case all is fine. The so called cofactor h is smaller or equal to four. If we multiply any base point G by 4 we get another base point G'. The order of the subgroup of G' is (p+1)/4, a prime - perfect! 
 
 It also works with a = 0, and b nonzero, if the greatest common divisor of 3 and p-1 is one, gcd(3, p-1) = 1. Now the number of points is also (p+1). We can choose a prime p, so that (p+1)/12 is a prime and G' = 12 G, again the subgroup of the point G' is prime. It can might be proven: https://math.stackexchange.com/questions/234837/prove-that-there-are-p1-points-on-the-elliptic-curve-y2-x3-1-over-m 
 
