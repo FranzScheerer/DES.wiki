@@ -1,4 +1,8 @@
-The equation y^2 = x^3 + ax + b (mod p) defines an elliptic curve. If we choose b = 0, and a nonzero, p and (p+1)/4 primes, p mod  4 = 3. We now can  calculate the number of points on the elliptic curve. The value is the prime p plus one, (p + 1). 
+The equation 
+
+y^2 = x^3 + ax + b (mod p) 
+
+defines an elliptic curve. If we choose b = 0, and a nonzero, p and (p+1)/4 primes, p mod  4 = 3. We now can  calculate the number of points on the elliptic curve. The value is the prime p plus one, (p + 1). 
 
 In such a case all is fine. The so called cofactor h is smaller or equal to four. If we multiply any base point G by 4 we get another base point G'. The order of the subgroup of G' is (p+1)/4, a prime - perfect! 
 
